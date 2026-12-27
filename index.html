@@ -12,7 +12,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
 <style>
-:root{--ink:#15171e;--muted:#5b5f6b;--line:#dedfe3;--soft:#f1f1ee;--green:#0d99ff;--green2:#0a7fd6;--lime:#9fd3ff;--sel:#0d99ff;--r:14px;--disp:"Bricolage Grotesque",DM Sans,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+:root{--ink:#14201a;--muted:#55625a;--line:#dde5da;--soft:#f1f6ef;--green:#3d6b38;--green2:#2f5529;--lime:#b9e28c;--sel:#4caf3e;--deep:#1e3a1b;--r:14px;--disp:"Bricolage Grotesque",DM Sans,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
@@ -27,8 +27,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .links{display:flex;gap:28px;align-items:center}
 .links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted)}
 .links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff!important;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;transition:background .2s,transform .2s}
-.btn:hover{background:var(--sel);transform:translateY(-1px)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff!important;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--deep);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:var(--ink)!important;border:1.5px solid var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:#fff!important}
 /* hero */
@@ -45,8 +45,8 @@ h1 em{font-style:normal;color:var(--green)}
 .stat span{font-size:14px;color:var(--muted)}
 /* sections */
 section{padding:88px 0}
-.band{background:var(--ink);color:#eef3ec}
-.band .muted,.band p{color:#b9c4bb}
+.band{background:var(--deep);color:#eef3ec}
+.band .muted,.band p{color:#c3d3bf}
 h2{font-family:var(--disp);font-size:clamp(30px,4vw,48px);letter-spacing:-.03em;line-height:1.1;font-weight:800;max-width:20ch}
 .kicker{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
 .band .kicker{color:var(--lime)}
@@ -107,6 +107,9 @@ h2{font-family:var(--disp);font-size:clamp(30px,4vw,48px);letter-spacing:-.03em;
 .contact h2{margin:0 auto}
 .contact .sub{margin:16px auto 0}
 .contact .ctas{justify-content:center}
+.band .btn{background:var(--lime);color:var(--deep)!important}.band .btn:hover{background:#fff}
+.band .btn.ghost{background:transparent;color:#fff!important;border-color:rgba(255,255,255,.5)}.band .btn.ghost:hover{background:#fff;color:var(--deep)!important}
+.band h2{color:#fff}
 footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
@@ -114,13 +117,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero{padding:56px 0 40px}
 .herogrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
 .herogrid h1{max-width:12ch}
-.herogrid h1 .swap{display:inline-block;color:var(--sel);position:relative}
+.herogrid h1 .swap{display:inline-block;color:var(--green);position:relative}
 .canvas{position:relative;background:var(--soft);border-radius:20px;padding:44px 28px 28px;background-image:radial-gradient(#c9cbd1 1px,transparent 1px);background-size:18px 18px}
 .flabel{position:absolute;top:16px;left:28px;font-family:var(--mono);font-size:12px;color:var(--muted);display:flex;gap:10px;align-items:center}
 .flabel b{font-weight:500;color:var(--ink)}
 .flabel .live{display:none;color:#18a058}
 .frame{position:relative;aspect-ratio:1400/761;border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 1px 0 var(--line),0 24px 50px -28px rgba(21,23,30,.45)}
-.wire{position:absolute;inset:0;padding:4% 5%;display:grid;grid-template-rows:9% 6% 1fr 22%;gap:4%}
+.wire{position:absolute;inset:0}.wire i{position:absolute;background:#e6e8e3;border-radius:5px}
 .wire div{background:#e9eaee;border-radius:4px;position:relative}
 .wire .r1{display:grid;grid-template-columns:18% 1fr 14%;gap:4%;background:none}
 .wire .r1 i,.wire .r3 i{background:#e3e4e9;border-radius:4px}
@@ -128,21 +131,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .wire .r3{display:grid;grid-template-columns:repeat(6,1fr);gap:3%;background:none}
 .real{position:absolute;inset:0;clip-path:inset(0 100% 0 0)}
 .real img{width:100%;height:100%;object-fit:cover;object-position:top}
-.scan{position:absolute;top:-10px;bottom:-10px;width:2px;background:var(--sel);left:0;opacity:0;box-shadow:0 0 0 4px rgba(13,153,255,.15)}
+.scan{position:absolute;top:-10px;bottom:-10px;width:2px;background:var(--sel);left:0;opacity:0;box-shadow:0 0 0 4px rgba(61,107,56,.18)}
 .selbox{position:absolute;border:1.5px solid var(--sel);pointer-events:none}
 .selbox:before,.selbox:after,.selbox i:before,.selbox i:after{content:"";position:absolute;width:7px;height:7px;background:#fff;border:1.5px solid var(--sel)}
 .selbox:before{top:-5px;left:-5px}.selbox:after{top:-5px;right:-5px}.selbox i:before{bottom:-5px;left:-5px}.selbox i:after{bottom:-5px;right:-5px}
 .selbox em{position:absolute;bottom:-26px;left:50%;transform:translateX(-50%);font-style:normal;font-family:var(--mono);font-size:11px;background:var(--sel);color:#fff;padding:2px 7px;border-radius:4px;white-space:nowrap}
-.hs{top:22%;left:4%;width:92%;height:50%}
-.chip{position:absolute;right:-14px;bottom:-18px;background:var(--ink);color:#e6e8ee;font-family:var(--mono);font-size:12px;padding:12px 14px;border-radius:10px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);line-height:1.5;opacity:0}
-.chip span{color:#7cc4ff}
+.hs{top:22%;left:6.5%;width:48%;height:47%}
+.chip{position:absolute;right:-14px;bottom:-18px;background:var(--deep);color:#e6e8ee;font-family:var(--mono);font-size:12px;padding:12px 14px;border-radius:10px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);line-height:1.5;opacity:0}
+.chip span{color:var(--lime)}
 .steplbl{display:flex;gap:8px;margin-top:18px;font-family:var(--mono);font-size:12px}
 .steplbl span{padding:5px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:#fff}
-.steplbl span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.steplbl span.on{background:var(--green);color:#fff;border-color:var(--green)}
 /* marquee */
-.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:18px 0;white-space:nowrap}
+.marq{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:18px 0;white-space:nowrap}
 .marq .track{display:inline-flex;gap:48px;font-family:var(--disp);font-size:28px;font-weight:700;letter-spacing:-.02em;color:#b5b8c0}
-.marq .track span:nth-child(odd){color:var(--ink)}
+.marq .track span:nth-child(odd){color:var(--green)}
 /* card hover: figma selection */
 .card{position:relative;overflow:visible}
 .card .img,.card .app{border-radius:var(--r) var(--r) 0 0}
@@ -151,6 +154,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .card .selbox em{bottom:auto;top:-24px;left:10px;transform:none}
 .stats{margin-top:40px}
 @media(max-width:900px){.herogrid{grid-template-columns:1fr}.chip{right:8px}}
+
+/* v3 layout: title first, big showcase */
+.hero{padding:120px 0 72px}
+h1.title{font-size:clamp(46px,8.4vw,118px);line-height:.98;letter-spacing:-.045em;max-width:none;margin:28px 0 40px}
+h1.title .line{display:block;overflow:hidden;padding-bottom:.06em}
+h1.title .line>span{display:block}
+h1.title em{font-style:normal;color:var(--green)}
+.herofoot{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:32px}
+.herofoot .lead{max-width:46ch;margin:0}
+.herofoot .ctas{margin:0}
+.cycle{display:block;margin-top:6px;color:var(--ink);font-weight:600}
+.cycle b{color:var(--green);display:inline-block;border-bottom:3px solid var(--lime)}
+.showcase{padding:24px 0 120px}
+.showcase .wrap{max-width:min(1160px,calc((100vh - 250px) * 1.84 + 160px))}
+.showcase .steplbl{margin:0 0 20px;align-items:center;flex-wrap:wrap}
+.showcase .steplbl small{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.showcase .canvas{padding:64px 56px 56px;border-radius:28px}
+.showcase .flabel{top:24px;left:56px}
+.showcase .chip{right:24px;bottom:24px}
+.statsec{padding:0 0 120px}
+.statsec .stats{margin-top:0;gap:20px}
+.stat{padding:32px 28px}
+section{padding:120px 0}
+.case{margin-top:96px;gap:72px}
+.grid{gap:36px;margin-top:72px}
+.card .body{padding:24px 26px 28px}
+@media(max-width:900px){.hero{padding:72px 0 48px}.showcase .canvas{padding:48px 16px 24px}.showcase .flabel{left:16px}.showcase .steplbl small{display:none}section{padding:80px 0}.case{gap:32px;margin-top:64px}}
 /* responsive */
 @media(max-width:900px){
  .links a:not(.btn){display:none}
@@ -177,42 +207,46 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
- <div class="herogrid">
-  <div>
-   <span class="eyebrow" data-in><i></i>Open to remote roles on UK, EU and Australian hours</span>
-   <h1 data-in>I design it in <span class="swap">Figma</span>. Then I build it in WordPress.</h1>
-   <p class="lead" data-in>Senior WordPress developer and web designer. Every site starts with the client's real problem and ends as a custom build that sells, wins funding or wins clients. No templates.</p>
-   <div class="ctas" data-in>
-    <a class="btn" href="#work">See the work</a>
-    <a class="btn ghost" href="mailto:mugambid47@gmail.com" data-track="email_click" data-item="hero">Email me</a>
-   </div>
-  </div>
-  <div data-in>
-   <div class="canvas" id="canvas">
-    <div class="flabel"><span id="fname"><b>Colcal / Home</b> &middot; 1440</span><span class="live" id="flive">&#9679; colcalmachinery.co.ke is live</span></div>
-    <div class="frame">
-     <div class="wire" aria-hidden="true">
-      <div class="r1"><i></i><i></i><i></i></div>
-      <div></div>
-      <div class="hero-b"></div>
-      <div class="r3"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-     </div>
-     <div class="real" id="real"><img src="img/colcal.jpg" alt="The finished Colcal Machinery store, built in WordPress"></div>
-     <div class="selbox hs" id="sel"><i></i><em id="seltxt">Hero banner &middot; 1296 &times; 380</em></div>
-     <div class="scan" id="scan"></div>
-    </div>
-    <div class="chip" id="chip"><span>woocommerce</span>/content-product.php<br>&#10003; custom template, not a theme</div>
-   </div>
-   <div class="steplbl" aria-hidden="true"><span class="on" id="s1">Design in Figma</span><span id="s2">Build in WordPress</span><span id="s3">Live and selling</span></div>
+ <span class="eyebrow" data-in><i></i>Senior WordPress Developer and Web Designer &middot; Remote</span>
+ <h1 class="title"><span class="line"><span>I design it in <em>Figma.</em></span></span><span class="line"><span>Then I build it in WordPress.</span></span></h1>
+ <div class="herofoot">
+  <p class="lead" data-in>Custom sites for real business problems. No templates. <span class="cycle">I build <b id="cyc">ecommerce stores</b></span></p>
+  <div class="ctas" data-in>
+   <a class="btn" href="#work">See the work</a>
+   <a class="btn ghost" href="mailto:mugambid47@gmail.com" data-track="email_click" data-item="hero">Email me</a>
   </div>
  </div>
+</div></header>
+
+<section class="showcase" id="showcase"><div class="wrap">
+ <div class="steplbl" aria-hidden="true"><span class="on" id="s1">Design in Figma</span><span id="s2">Build in WordPress</span><span id="s3">Ready to launch</span><small>Scroll to watch it come to life</small></div>
+ <div class="canvas" id="canvas">
+    <div class="flabel"><span id="fname"><b>Ficha Uchi / Home</b> &middot; 1440</span><span class="live" id="flive">&#9679; Built in WordPress &middot; launching Jan 2027</span></div>
+    <div class="frame">
+     <div class="wire" aria-hidden="true">
+      <i style="left:8%;top:4%;width:6%;height:6%"></i><i style="left:36%;top:4.5%;width:38%;height:4%"></i><i style="left:76%;top:3.5%;width:6%;height:5%;border-radius:99px"></i><i style="left:83%;top:3.5%;width:9%;height:5%;border-radius:99px"></i>
+      <i style="left:8%;top:16%;width:12%;height:4%;border-radius:99px"></i>
+      <i style="left:8%;top:24%;width:45%;height:12%"></i><i style="left:8%;top:39%;width:21%;height:12%"></i><i style="left:8%;top:54%;width:25%;height:12%"></i>
+      <i style="left:8%;top:71%;width:36%;height:3%"></i><i style="left:8%;top:76%;width:30%;height:3%"></i>
+      <i style="left:8%;top:84%;width:23%;height:7%;border-radius:99px"></i><i style="left:33%;top:84%;width:12%;height:7%;border-radius:99px"></i>
+      <i style="left:53%;top:52%;width:44%;height:80%;border-radius:50%"></i><i style="left:55%;top:19%;width:16%;height:12%;border-radius:12px"></i>
+     </div>
+     <div class="real" id="real"><img src="img/ficha-hero.jpg" alt="The finished Ficha Uchi campaign site, built in WordPress, with the headline Your data. Your rules."></div>
+     <div class="selbox hs" id="sel"><i></i><em id="seltxt">Headline &middot; Your data. Your rules.</em></div>
+     <div class="scan" id="scan"></div>
+    </div>
+    <div class="chip" id="chip"><span>ficha-uchi</span>/page-campaign.php<br>&#10003; one template, English and Swahili</div>
+   </div>
+</div></section>
+
+<section class="statsec"><div class="wrap">
  <div class="stats">
   <div class="stat" data-up><b data-count="26" data-pre="KES " data-suf="M">KES 26M</b><span>in 2026 sales through a WooCommerce store I built</span></div>
   <div class="stat" data-up><b data-count="18396">18,396</b><span>customer enquiries from that store in 2026</span></div>
   <div class="stat" data-up><b data-count="13.9" data-suf="M" data-dec="1">13.9M</b><span>impressions from search and marketing in 2026</span></div>
   <div class="stat" data-up><b data-count="50" data-suf="+">50+</b><span>websites designed and shipped</span></div>
  </div>
-</div></header>
+</div></section>
 <div class="marq" aria-hidden="true"><div class="track" id="track"><span>Colcal Machinery</span><span>Homeland Events</span><span>Youth Plug</span><span>Maono Space</span><span>CohorEd</span><span>Open Institute</span><span>Ficha Uchi</span><span>Skyway</span><span>EADGC</span><span>AI Mtaani</span></div></div>
 
 <section id="work" style="padding-top:24px"><div class="wrap">
@@ -294,7 +328,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  </div>
 </div></section>
 
-<section class="contact" id="contact" style="background:var(--soft)"><div class="wrap">
+<section class="contact band" id="contact"><div class="wrap">
  <p class="kicker">Let's talk</p>
  <h2>Need a WordPress developer who thinks like a designer?</h2>
  <p class="sub">Tell me about the role or the project. I reply within a day.</p>
@@ -320,7 +354,11 @@ if(window.gsap&&window.ScrollTrigger){
  mm.add("(prefers-reduced-motion: no-preference)",function(){
   var tr=document.getElementById('track'); tr.innerHTML+=tr.innerHTML;
   gsap.to(tr,{xPercent:-50,ease:"none",duration:40,repeat:-1});
-  gsap.from("[data-in]",{y:28,autoAlpha:0,duration:.9,ease:"power3.out",stagger:.12});
+  var intro=gsap.timeline({defaults:{ease:"power4.out"}});
+  intro.from("h1.title .line>span",{yPercent:110,duration:1.1,stagger:.15})
+       .from("[data-in]",{y:24,autoAlpha:0,duration:.8,stagger:.1},"-=.6");
+  var words=["ecommerce stores","campaign sites","NGO platforms","custom themes","event sites"],wi=0,cyc=document.getElementById("cyc");
+  gsap.timeline({repeat:-1,delay:2}).to(cyc,{yPercent:-60,autoAlpha:0,duration:.35,ease:"power2.in",onComplete:function(){wi=(wi+1)%words.length;cyc.textContent=words[wi];}}).fromTo(cyc,{yPercent:60,autoAlpha:0},{yPercent:0,autoAlpha:1,duration:.45,ease:"power3.out"}).to({},{duration:1.6});
   ScrollTrigger.batch("[data-up]",{start:"top 88%",once:true,onEnter:function(b){gsap.fromTo(b,{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.8,ease:"power3.out",stagger:.08,overwrite:true});}});
   document.querySelectorAll("[data-count]").forEach(function(el){
    var o={v:0},end=+el.dataset.count,dec=+(el.dataset.dec||0),pre=el.dataset.pre||"",suf=el.dataset.suf||"";
@@ -332,8 +370,8 @@ if(window.gsap&&window.ScrollTrigger){
  function steps(n){["s1","s2","s3"].forEach(function(id,i){document.getElementById(id).classList.toggle("on",i===n);});}
  function heroTl(){
   var tl=gsap.timeline({defaults:{ease:"none"}});
-  tl.to("#sel",{top:"3%",left:"3%",width:"94%",height:"10%",duration:.25},0)
-    .call(function(){document.getElementById("seltxt").innerHTML="Header &middot; search + cart";},null,.12)
+  tl.to("#sel",{top:"2.5%",left:"75%",width:"18%",height:"7%",duration:.25},0)
+    .call(function(){document.getElementById("seltxt").innerHTML="EN / SW switch";},null,.12)
     .call(function(){steps(0);},null,.05)
     .to("#scan",{autoAlpha:1,duration:.02},.3)
     .call(function(){steps(1);},null,.32)
@@ -349,7 +387,7 @@ if(window.gsap&&window.ScrollTrigger){
  }
  mm.add("(prefers-reduced-motion: no-preference) and (min-width: 901px)",function(){
   var tl=heroTl();
-  ScrollTrigger.create({animation:tl,trigger:"#top",start:"top top",end:"+=1100",pin:true,scrub:.6});
+  ScrollTrigger.create({animation:tl,trigger:"#showcase",start:"top 76px",end:"+=1400",pin:true,scrub:.6});
  });
  mm.add("(prefers-reduced-motion: no-preference) and (max-width: 900px)",function(){
   var tl=heroTl(); tl.pause();
